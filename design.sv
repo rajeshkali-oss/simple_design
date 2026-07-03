@@ -1,6 +1,8 @@
 module buggy(
-  //changes in main branch
-  input  clk4, clk7, rst,
+  //changes clk1 to clk0
+  input  clk0, clk2, rst,
+  //added new line in main
+  input sum,
   input  [3:0] a, b,
   output reg [3:0] y);
   wire net;          //2 floating
